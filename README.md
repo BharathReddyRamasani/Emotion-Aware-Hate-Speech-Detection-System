@@ -1,4 +1,5 @@
-# 🛡️ EmiHate Intelligence Grid
+# 🛡️ Emotion-Aware Hate Speech Detection System
+
 
 **Multilingual | Explainable | Neural Grid**
 
